@@ -62,6 +62,8 @@
     <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
       <a href="#tentang" class="hover:text-indigo-600 transition-colors">Tentang Saya</a>
       <a href="#layanan" class="hover:text-indigo-600 transition-colors">Layanan Aplikasi</a>
+      <!-- Menu Pembelajaran Baru Mengarah ke file HTML terpisah di tab baru -->
+      <a href="pembelajaran.html" target="_blank" rel="noopener" class="hover:text-indigo-600 transition-colors">Pembelajaran</a>
       <a href="#kontak" class="hover:text-indigo-600 transition-colors">Kontak</a>
     </div>
 
@@ -81,6 +83,8 @@
   <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-5 py-4 space-y-3">
     <a href="#tentang" class="block text-sm font-medium text-slate-700 py-1">Tentang Saya</a>
     <a href="#layanan" class="block text-sm font-medium text-slate-700 py-1">Layanan Aplikasi</a>
+    <!-- Menu Pembelajaran Baru Mengarah ke file HTML terpisah di tab baru untuk Mobile -->
+    <a href="pembelajaran.html" target="_blank" rel="noopener" class="block text-sm font-medium text-slate-700 py-1">Pembelajaran</a>
     <a href="#kontak" class="block text-sm font-medium text-slate-700 py-1">Kontak</a>
     <a href="https://wa.me/6285179979388?text=Halo%20Pak%20Fathi%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20transformasi%20digital%20sekolah%20kami."
        target="_blank" rel="noopener"
@@ -374,8 +378,7 @@
     link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
   });
 
-  // Robust smooth-scroll for all in-page nav links (Tentang Saya, Layanan Aplikasi, Kontak),
-  // with offset for the sticky header. Works even in embeds where CSS scroll-behavior is ignored.
+  // Smooth-scroll untuk anchor link saja (mengabaikan href yang tidak dimulai dengan #)
   document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', (e) => {
       const targetId = link.getAttribute('href').slice(1);
