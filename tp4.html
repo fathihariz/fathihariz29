@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Materi TP 1: Berpikir Komputasional - Fathi.id</title>
+<meta name="description" content="Materi pembelajaran Informatika Kelas X TP 1: Berpikir Komputasional." />
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Plus Jakarta Sans"', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
+  .grid-texture {
+    background-image: linear-gradient(to right, rgba(79,70,229,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(79,70,229,0.06) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+</style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+<!-- NAVBAR -->
+<header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+  <nav class="max-w-4xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-slate-600 hover:text-indigo-600 transition-colors font-medium text-sm">
+      <i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda
+    </a>
+    <a href="index.html" class="flex items-center gap-2 shrink-0">
+      <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-600 to-emerald-500 flex items-center justify-center text-white text-xs">
+        <i class="fa-solid fa-laptop-code"></i>
+      </span>
+      <span class="font-display font-bold text-slate-900 hidden sm:block">Fathi<span class="text-indigo-600">.id</span></span>
+    </a>
+  </nav>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="flex-grow grid-texture py-12 sm:py-16">
+  <div class="max-w-3xl mx-auto px-5 sm:px-8">
+    
+    <!-- Breadcrumb & Badge -->
+    <div class="mb-6 flex items-center gap-3">
+      <span class="inline-flex items-center gap-1.5 bg-indigo-50 text-indigo-700 text-xs font-bold px-3 py-1 rounded-full border border-indigo-100 uppercase tracking-wide">
+        <i class="fa-solid fa-book-open"></i> Informatika Kelas X
+      </span>
+      <span class="text-slate-400 text-sm">/</span>
+      <span class="text-slate-500 text-sm font-medium">TP 1</span>
+    </div>
+
+    <!-- Title Area -->
+    <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mb-4 leading-tight">
+      TP 4: Jaringan Komputer & Internet
+    </h1>
+    <p class="text-lg text-slate-600 mb-10 leading-relaxed">
+      Konsep routing, topologi, dan konektivitas internet. Mempelajari bagaimana perangkat saling terhubung dalam skala lokal (LAN) hingga global (Internet).
+    </p>
+
+    <!-- Download Card -->
+    <div class="bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-xl shadow-slate-200/50 text-center relative overflow-hidden">
+      <!-- Decorative Element -->
+      <div class="absolute -top-10 -right-10 w-32 h-32 bg-emerald-50 rounded-full blur-2xl"></div>
+      
+      <div class="w-16 h-16 mx-auto rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-3xl mb-6 relative z-10">
+        <i class="fa-solid fa-file-pdf"></i>
+      </div>
+      
+      <h3 class="text-xl font-display font-bold text-slate-900 mb-2 relative z-10">Unduh Materi Modul TP 1</h3>
+      <p class="text-sm text-slate-500 mb-8 max-w-md mx-auto relative z-10">
+        Klik tombol di bawah ini untuk mengunduh modul PDF dan presentasi. Tautan akan melewati halaman sponsor untuk mendukung pengembangan.
+      </p>
+
+      <!-- Sebelumnya: href="#LINK_IKLAN_TP1_ANDA" -->
+      <!-- GANTI MENJADI: -->
+
+      <a href="tp1.html" class="block w-full text-center bg-white border border-slate-300 hover:border-indigo-500 hover:text-indigo-600 text-slate-700 text-sm font-semibold py-2.5 rounded-lg transition-colors">
+        <i class="fa-solid fa-arrow-right mr-1"></i> Buka Halaman Materi
+      </a>
+      
+      <!-- Lakukan hal yang sama untuk tp2.html, tp3.html, dan tp4.html di kotak-kotak berikutnya -->
+
+      <div class="mt-8 pt-6 border-t border-slate-100">
+        <a href="https://drive.google.com/drive/folders/1ItWTAAp_hFj6jk3gYnCKqBxZ81KSZc_K?usp=sharing" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 hover:text-emerald-700 transition-colors">
+          <i class="fa-brands fa-google-drive"></i> Akses Semua Folder Materi di Google Drive
+        </a>
+      </div>
+    </div>
+
+    <!-- Donasi Section -->
+    <div class="mt-12 bg-slate-900 rounded-3xl p-8 text-white relative overflow-hidden shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <h3 class="font-display font-bold text-xl mb-2"><i class="fa-solid fa-mug-hot text-emerald-400 mr-2"></i>Traktir Saya Kopi</h3>
+        <p class="text-slate-400 text-sm max-w-sm">
+          Dukung pembuatan materi selanjutnya melalui donasi seikhlasnya via GoPay.
+        </p>
+      </div>
+      <div class="bg-white/10 p-4 rounded-xl text-center shrink-0 w-full md:w-auto border border-white/20">
+        <div class="text-2xl font-display font-bold text-emerald-400 mb-2 tracking-wider" id="gopayNumber">0851-7997-9388</div>
+        <button onclick="copyGopayNumber()" class="w-full bg-white text-slate-900 hover:bg-emerald-50 font-semibold py-2 px-4 rounded-lg transition-colors text-sm flex items-center justify-center gap-2">
+          <i class="fa-regular fa-copy"></i> Salin GoPay
+        </button>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-white border-t border-slate-200 py-6 mt-auto">
+  <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center text-sm text-slate-500">
+    <p>© 2026 Fathi.id — Dibuat untuk Pendidikan Indonesia.</p>
+  </div>
+</footer>
+
+<script>
+  function copyGopayNumber() {
+    const numberToCopy = "085179979388"; 
+    navigator.clipboard.writeText(numberToCopy).then(() => {
+      alert("Nomor GoPay (085179979388) berhasil disalin!");
+    }).catch(err => {
+      console.error('Gagal menyalin teks: ', err);
+    });
+  }
+</script>
+</body>
+</html>
